@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌍 Sistema Sesiones - Localizaciones</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>🌍 <strong>Sistema de Sesiones</strong></h1>
+            <p class="subtitle">Módulo 4 - Arreglos + LocalStorage</p>
+        </header>
+
+        <main class="main-content">
+            <!-- MÓDULO 4: Formulario Usuario -->
+            <section class="user-section">
+                <h2>👤 Sesión Actual</h2>
+                <div class="user-card" id="userCard">
+                    <p><strong>ID Usuario:</strong> <span id="userId">Invitado</span></p>
+                    <p><strong>Última IP:</strong> <span id="userIP">-</span></p>
+                    <p><strong>Sesión iniciada:</strong> <span id="sessionTime">-</span></p>
+                </div>
+            </section>
+
+            <!-- MÓDULO 4: Buscador Localizaciones -->
+            <section class="search-section">
+                <h2>🗺️ Buscar Localización</h2>
+                <input type="text" id="locationInput" placeholder="Ej: Santiago, Valparaíso...">
+                <button onclick="buscarLocalizacion()">🔍 Buscar</button>
+            </section>
+
+            <!-- MÓDULO 4: Historial Localizaciones -->
+            <section class="history-section">
+                <h2>📋 Últimas Localizaciones (<span id="historialCount">0</span>)</h2>
+                <div id="historialList" class="historial-list"></div>
+                <button onclick="limpiarHistorial()" class="clear-btn">🗑️ Limpiar Historial</button>
+            </section>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
